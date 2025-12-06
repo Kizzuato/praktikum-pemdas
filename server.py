@@ -32,16 +32,15 @@ def get_messages():
 @app.route('/api', methods=['POST'])
 def add_message():
     data = request.get_json() or {}
-    text = data.get('text')
-    if text is None:
+    temperature = data.get('temperature')
+    humidity = data.get('humidity')
+    if temperature and humidity is None:
         return jsonify({'error': 'Missing "text" field'}), 400
 
     messages = load_messages()
-    # compute next id reliably even if messages list isn't contiguous
-    next_id = max((m.get('id', 0) for m in messages), default=0) + 1
     new_message = {
-        'id': next_id,
-        'text': text
+        'temperature': temperature,
+        'humidity': humidity
     }
     messages.append(new_message)
     save_messages(messages)
@@ -49,4 +48,4 @@ def add_message():
 
 
 if __name__ == '__main__':
-    app.run(debug=True)
+    app.run(debug=True, host="0.0.0.0")

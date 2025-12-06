@@ -1,0 +1,46 @@
+[
+  {
+    "temperature": null,
+    "humidity": 76
+  },
+  {
+    "temperature": null,
+    "humidity": 79
+  },
+  {
+    "temperature": null,
+    "humidity": 79
+  },
+  {
+    "temperature": 25.8,
+    "humidity": 81
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  },
+  {
+    "temperature": 24.8,
+    "humidity": 74
+  }
+]
